@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<rss version="2.0"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:media="http://search.yahoo.com/mrss/"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:georss="http://www.georss.org/georss">
+
+  <channel>
+    <title>
+      <![CDATA[  Dyer Geologist  ]]>
+    </title>
+    <link> https://www.scdyer.com </link>
+    <description>
+      <![CDATA[  This is Sabastien Dyer&#39;s personal website, subscribe for blog posts on geology, science, and technology  ]]>
+    </description>
+    <atom:link
+      href="https://www.scdyer.com/feed.xml"
+      rel="self"
+      type="application/rss+xml" />
+
+
+<item>
+  <title>
+    <![CDATA[  The Long Winding Path Back to Linux Mint  ]]>
+  </title>
+  <link> https://www.scdyer.com/blog/linuxmint/index.html </link>
+  <guid> https://www.scdyer.com/blog/linuxmint/index.html </guid>
+  <description>
+    <![CDATA[  Sometimes when something works, you should keep using it  ]]>
+  </description>  
+  
+  <content:encoded>
+    <![CDATA[  
+<h1 id="the_long_winding_path_back_to_linux_mint">The Long Winding Path Back to Linux Mint</h1>
+<p>This is a story about how I thought I wanted something I didn&#39;t. The title is tongue-in-cheek because the path was not truly that long or that winding.</p>
+<p>I run Linux on my machine and the distribution of my choice since I installed it has been Linux Mint. This is a distribution commonly recommended to Linux newbies because it is so easy to use and comes with most everything you need from a personal computer. It served me well for some time and aside from the occasional, easy to resolve issue, it was pretty rock solid. I eventually came to a point where I had an issue that would best be resolved by just upgrading to a new version of Mint and I thought to myself: Maybe this is a good opportunity to experiment.</p>
+<p>This was my hubris.</p>
+<p>Being a masochist, the distribution I wanted to try next was one that many spoke of in hushed tones. Most are recommended to avoid it due to its difficulty and complexity of use. This distribution is Gentoo. It is compiled from the source code and comes with no batteries included. I wanted to see if it was really as hard as people said, and I wanted to try out a new window manager I heard of called niri, which wasn&#39;t easily available on Linux Mint. So I went through the steps and mistakes of installing Gentoo, I got it running, I messed around with it, and then I broke it. I&#39;m not entirely sure what I did wrong, I think it was probably some mistake I made when installing proprietary NVIDIA drivers, but the thing was borked and I said fuck it and moved on.</p>
+<p>Next on my list was Debian. This is the grandparent distribution to Linux Mint and so a lot more familiar to me and far easier to install than Gentoo. I got it running easy enough but getting niri on it was a bit of a headache. I installed dank material shell and got it working but there were quite a few issues I had to sort out. Some programs I use frequently weren&#39;t working that well on this set up either but I kept trying. For a while this was fun and new and cool, but the lustre didn&#39;t take long to fade and I found the friction of use started to become too much for me. I was having driver issues and compatibility issues and I could have probably solved them but I decided to say fuck it and just went back to Linux Mint.</p>
+<p>I finally settled on Linux Mint XFCE, a lightweight and customizable desktop environment. Here everything just... works. It is pretty miraculous. It took very little time to customize to look mostly how I want it to &#40;for now&#41; and there is very little friction to using this machine. I tried to play and experiment with text editors like emacs and helix but at the end of the day, I had to admit that VScode is just too easy to use and I was used to it. My small protest against Microsoft is to use VScodium and at least that way I don&#39;t have the constant harassment about using AI and copilot and the codium plugins store has all the plugins I regularly use. </p>
+<p>All in all, while experimenting is fun I think that it would be wise if I keep that to virtual machines in the foreseeable future. At least until I feel that itch again.</p>
+ ]]>
+  </content:encoded>
+    
+  <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Sabastien Dyer</atom:name>
+  </atom:author>
+        
+</item>
+</channel></rss>
